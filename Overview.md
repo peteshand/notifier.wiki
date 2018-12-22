@@ -1,5 +1,3 @@
-## Overview
-
 Notifiers are a scalable and lightweight way to listen to changes to an object's value. Essentially they allow you to wrap any Type within a Notifier object and then listen to changes to the value.
 
 Benefits:
